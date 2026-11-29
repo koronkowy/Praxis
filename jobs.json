@@ -290,7 +290,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-11-09",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -542,7 +542,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1060,7 +1060,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1074,7 +1074,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
