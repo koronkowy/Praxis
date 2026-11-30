@@ -290,7 +290,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-11-09",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -542,7 +542,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -1060,7 +1060,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -1074,7 +1074,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -1458,13 +1458,13 @@
   {
     "title": "Communities In Schools - Student Support Specialist Billingsville",
     "company": "Ascend Nonprofit Solutions",
-    "status": "active",
+    "status": "expired",
     "url": "https://ascendnps.isolvedhire.com/jobs/1891668",
     "company_url": "https://ascendnps.isolvedhire.com",
     "listed_locations": "Charlotte, NC",
     "eligibility_regions": "US-East",
     "model": "Onsite",
-    "deadline": "2026-11-29",
+    "deadline": "Expired",
     "post_date": "2026-11-11",
     "needs_manual_check": false,
     "last_manual_check": ""
