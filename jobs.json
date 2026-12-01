@@ -548,7 +548,7 @@
   {
     "title": "2026 Managing Director",
     "company": "United We Dream Network, Inc.",
-    "status": "active",
+    "status": "expired",
     "url": "https://unitedwedreamnetwork.applytojob.com/apply/Xo9uEA3uNC/2026-Managing-Director?source=Our%20Career%20Page%20Widget",
     "company_url": "https://unitedwedream.org/",
     "listed_locations": "Washington, DC",
@@ -1592,7 +1592,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-15",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1920,7 +1920,7 @@
   {
     "title": "Chief of Staff to the CEO",
     "company": "Mozilla",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.mozilla.org/en-US/careers/position/gh/8359281/",
     "company_url": "https://www.mozilla.org",
     "listed_locations": "Remote Canada, Remote Germany, Remote UK, Remote US",
