@@ -562,7 +562,7 @@
   {
     "title": "Creative Design & Website Associate",
     "company": "United We Dream Network, Inc.",
-    "status": "active",
+    "status": "expired",
     "url": "https://unitedwedreamnetwork.applytojob.com/apply/ZbgePg99pA/Creative-Design-Website-Associate?source=Our%20Career%20Page%20Widget",
     "company_url": "https://unitedwedream.org/",
     "listed_locations": "Washington, DC",
@@ -1578,7 +1578,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-08-27",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1592,7 +1592,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-15",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
