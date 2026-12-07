@@ -2102,7 +2102,7 @@
   {
     "companyName": "Washington Immigrant Solidarity Network (WAISN)",
     "companyWebsite": "https://waisn.org",
-    "careersPage": "",
+    "careersPage": "https://waisn.org/careers/",
     "notes": "Based in Burien/King County, WAISN is the largest immigrant-led coalition in Washington, running rapid-response deportation defense hotlines, mutual aid, and systemic campaigns against ICE.",
     "category": "Immigration, Law, Diaspora"
   },
@@ -2123,7 +2123,7 @@
   {
     "companyName": "Casa Latina",
     "companyWebsite": "https://casa-latina.org",
-    "careersPage": "",
+    "careersPage": "https://casa-latina.org/seattle-nonprofits/",
     "notes": "Based in Seattle, this grassroots organization empowers Latino immigrants through day-laborer worker centers, wage-theft defense, and collective bargaining.",
     "category": "Immigration, Labor, Diaspora"
   },
@@ -2136,7 +2136,7 @@
   },
   {
     "companyName": "The Northwest Network of Bi, Trans, Lesbian and Gay Survivors of Abuse",
-    "companyWebsite": "https://nwnetwork.org",
+    "companyWebsite": "https://www.nwnetworklgbtq.org/",
     "careersPage": "",
     "notes": "Based in Seattle, this organization explicitly rejects carceral/police responses to domestic violence, using a survivor-centered, transformative justice framework.",
     "category": "LGBTQIA+, Equality, Law"
@@ -2144,14 +2144,14 @@
   {
     "companyName": "Entre Hermanos",
     "companyWebsite": "https://entrehermanos.org",
-    "careersPage": "",
+    "careersPage": "https://entrehermanos.org/careers/",
     "notes": "A vital Seattle-based grassroots organization promoting the health, well-being, and civil rights of the Latine LGBTQ+ community.",
     "category": "LGBTQIA+, Equality, Health, Diaspora"
   },
   {
     "companyName": "API Chaya",
     "companyWebsite": "https://apichaya.org",
-    "careersPage": "",
+    "careersPage": "https://www.apichaya.org/careers",
     "notes": "Empowers Asian, South Asian, and Pacific Islander survivors of systemic violence and human trafficking in King County through community organizing and non-carceral support.",
     "category": "Equality, Diaspora, Law"
   },
@@ -2172,7 +2172,7 @@
   {
     "companyName": "Front and Centered",
     "companyWebsite": "https://frontandcentered.org",
-    "careersPage": "",
+    "careersPage": "https://frontandcentered.org/join-our-team/",
     "notes": "A statewide coalition headquartered in Seattle made up of communities of color-led groups fighting for a \"Just Transition\" away from extractive capitalism and environmental racism.",
     "category": "Environmental, Equality, Labor"
   },
@@ -2193,7 +2193,7 @@
   {
     "companyName": "Seattle LGBTQ+ Center (formerly Gay City)",
     "companyWebsite": "https://gaycity.org",
-    "careersPage": "",
+    "careersPage": "https://www.gaycity.org/jobs/",
     "notes": "Provides essential HIV/STI testing and resource navigation in Capitol Hill.",
     "category": "LGBTQIA+, Health, Equality"
   }
