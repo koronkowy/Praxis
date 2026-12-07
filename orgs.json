@@ -2084,5 +2084,117 @@
     "careersPage": "",
     "notes": "A grassroots, parent-led civil rights organization fighting for educational equity and dismantling systemic barriers for Latino and immigrant students in Oregon schools.",
     "category": "Children, Immigration, Equality, Diaspora"
+  },
+  {
+    "companyName": "Tenants Union of Washington State",
+    "companyWebsite": "https://tenantsunion.org",
+    "careersPage": "",
+    "notes": "Based in Seattle, this statewide membership organization builds working-class tenant power through direct organizing, eviction defense, and Know Your Rights workshops.",
+    "category": "Housing, Law"
+  },
+  {
+    "companyName": "Be:Seattle",
+    "companyWebsite": "https://beseattle.org",
+    "careersPage": "",
+    "notes": "A grassroots housing justice organization focused on tenant organizing, anti-displacement campaigns, and building community power against predatory corporate landlords.",
+    "category": "Housing"
+  },
+  {
+    "companyName": "Washington Immigrant Solidarity Network (WAISN)",
+    "companyWebsite": "https://waisn.org",
+    "careersPage": "",
+    "notes": "Based in Burien/King County, WAISN is the largest immigrant-led coalition in Washington, running rapid-response deportation defense hotlines, mutual aid, and systemic campaigns against ICE.",
+    "category": "Immigration, Law, Diaspora"
+  },
+  {
+    "companyName": "Colectiva Legal del Pueblo",
+    "companyWebsite": "https://colectivalegal.org",
+    "careersPage": "",
+    "notes": "Located in Burien, this is a non-hierarchical, collective-run legal organization founded by undocumented immigrants that provides community-led legal defense and fights deportations.",
+    "category": "Immigration, Law"
+  },
+  {
+    "companyName": "Advocates for Immigrants in Detention Northwest (AIDNW)",
+    "companyWebsite": "https://aidnw.org",
+    "careersPage": "",
+    "notes": "Works directly with people detained at the notorious Northwest ICE Processing Center in Tacoma (serving the broader King/Pierce region), providing post-release welcome support, commissary funds, and visitation to combat isolation.",
+    "category": "Immigration, Law, Housing"
+  },
+  {
+    "companyName": "Casa Latina",
+    "companyWebsite": "https://casa-latina.org",
+    "careersPage": "",
+    "notes": "Based in Seattle, this grassroots organization empowers Latino immigrants through day-laborer worker centers, wage-theft defense, and collective bargaining.",
+    "category": "Immigration, Labor, Diaspora"
+  },
+  {
+    "companyName": "Ingersoll Gender Center",
+    "companyWebsite": "https://ingersollgendercenter.org",
+    "careersPage": "",
+    "notes": "One of the oldest organizations by and for transgender and gender-diverse people in the country, based in Seattle. They focus heavily on mutual support, healthcare navigation, and economic justice.",
+    "category": "LGBTQIA+, Equality, Health"
+  },
+  {
+    "companyName": "The Northwest Network of Bi, Trans, Lesbian and Gay Survivors of Abuse",
+    "companyWebsite": "https://nwnetwork.org",
+    "careersPage": "",
+    "notes": "Based in Seattle, this organization explicitly rejects carceral/police responses to domestic violence, using a survivor-centered, transformative justice framework.",
+    "category": "LGBTQIA+, Equality, Law"
+  },
+  {
+    "companyName": "Entre Hermanos",
+    "companyWebsite": "https://entrehermanos.org",
+    "careersPage": "",
+    "notes": "A vital Seattle-based grassroots organization promoting the health, well-being, and civil rights of the Latine LGBTQ+ community.",
+    "category": "LGBTQIA+, Equality, Health, Diaspora"
+  },
+  {
+    "companyName": "API Chaya",
+    "companyWebsite": "https://apichaya.org",
+    "careersPage": "",
+    "notes": "Empowers Asian, South Asian, and Pacific Islander survivors of systemic violence and human trafficking in King County through community organizing and non-carceral support.",
+    "category": "Equality, Diaspora, Law"
+  },
+  {
+    "companyName": "Black Star Farmers",
+    "companyWebsite": "https://blackstarfarmers.org",
+    "careersPage": "",
+    "notes": "A Seattle-based collective dedicated to land and food sovereignty, mutual aid, and direct action, reclaiming urban land to feed marginalized communities.",
+    "category": "Environmental, Equality"
+  },
+  {
+    "companyName": "Beacon Food Forest",
+    "companyWebsite": "https://beaconfoodforest.org",
+    "careersPage": "",
+    "notes": "A community-led permaculture project on Beacon Hill operating on the commons model, dismantling corporate food systems by growing free, accessible food for the neighborhood.",
+    "category": "Environmental"
+  },
+  {
+    "companyName": "Front and Centered",
+    "companyWebsite": "https://frontandcentered.org",
+    "careersPage": "",
+    "notes": "A statewide coalition headquartered in Seattle made up of communities of color-led groups fighting for a \"Just Transition\" away from extractive capitalism and environmental racism.",
+    "category": "Environmental, Equality, Labor"
+  },
+  {
+    "companyName": "UAW Local 4121",
+    "companyWebsite": "https://uaw4121.org",
+    "careersPage": "",
+    "notes": "Represents over 6,000 Academic Student Employees, Postdocs, and Research Scientists at the University of Washington. They are notoriously militant, fiercely pro-Palestine, and actively organize around tenant rights and social housing in Seattle.",
+    "category": "Labor, Housing, Political"
+  },
+  {
+    "companyName": "Coalition of Anti-Racist Whites (CARW)",
+    "companyWebsite": "https://carw.org",
+    "careersPage": "",
+    "notes": "A Seattle grassroots group organizing white people to do concrete solidarity work, fundraising, and direct action in support of local BIPOC-led abolitionist and housing campaigns.",
+    "category": "Equality, Law, Housing"
+  },
+  {
+    "companyName": "Seattle LGBTQ+ Center (formerly Gay City)",
+    "companyWebsite": "https://gaycity.org",
+    "careersPage": "",
+    "notes": "Provides essential HIV/STI testing and resource navigation in Capitol Hill.",
+    "category": "LGBTQIA+, Health, Equality"
   }
 ]
