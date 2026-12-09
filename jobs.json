@@ -1584,7 +1584,7 @@
   {
     "title": "State Director, Wisconsin",
     "company": "Common Cause",
-    "status": "active",
+    "status": "expired",
     "url": "https://jobs.lever.co/commoncause/50fb1b97-a29f-413b-b9e8-25f524125801",
     "company_url": "https://www.commoncause.org",
     "listed_locations": "WI",
@@ -1592,7 +1592,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-15",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
