@@ -226,13 +226,13 @@
   {
     "title": "Senior Major Gifts Officer",
     "company": "Lambda Legal",
-    "status": "active",
+    "status": "expired",
     "url": "https://lambdalegal.applytojob.com/apply/axBpYY1qoK/Senior-Major-Gifts-Officer?source=Our%20Career%20Page%20Widget",
     "company_url": "http://www.lambdalegal.org",
     "listed_locations": "New York, NY",
     "eligibility_regions": "US-East",
     "model": "Hybrid",
-    "deadline": "2026-12-10",
+    "deadline": "Expired",
     "post_date": "2026-11-09",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -836,7 +836,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-11-10",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1578,7 +1578,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-08-27",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
