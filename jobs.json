@@ -10,7 +10,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-09",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -1598,7 +1598,7 @@
   {
     "title": "Associate Editor",
     "company": "Brennan Center for Justice",
-    "status": "active",
+    "status": "expired",
     "url": "https://brennancenter.applytojob.com/apply/WpIfUaLo9Q/Associate-Editor?source=Our%20Career%20Page%20Widget",
     "company_url": "http://www.brennancenter.org",
     "listed_locations": "New York, NY",
